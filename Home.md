@@ -1,6 +1,6 @@
 ![LuckPerms Wiki](https://i.imgur.com/VspwLDn.png)
 
-### The LuckPerms wiki has moved to a new home on [luckperms.net](http://luckperms.net/wiki).
+### The LuckPerms wiki has moved to a new home on [luckperms.net](https://luckperms.net/wiki).
 
 ➡️ ​ [**Click here**](https://luckperms.net/wiki) to go directly to the homepage.
 
