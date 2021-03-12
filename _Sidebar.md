@@ -1,0 +1,1 @@
+The LuckPerms wiki has moved to a new home on [luckperms.net](https://luckperms.net/wiki).
