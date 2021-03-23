@@ -2,7 +2,7 @@
 
 ### The LuckPerms wiki has moved to a new home on [luckperms.net](http://luckperms.net/wiki).
 
-➡️ ​ [**Click here**](https://luckperms.net/wiki/GM-&-PEX-Command-Equivalents) to go directly to the *GM & PEX Command Equivalents* page.
+➡️ ​ [**Click here**](https://luckperms.net/wiki/Migrating-from-GroupManager-or-PermissionsEx) to go directly to the *GM & PEX Command Equivalents* page.
 
 ___
 
